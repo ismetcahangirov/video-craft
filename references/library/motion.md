@@ -64,3 +64,20 @@ tünd pill-lər yelpik kimi yığılır, rəqəm sayılır.
 ### Mavi halqa pulsu (vurğu)
 Status: müşahidə · Mənbə: DgyyT4SzbFp 4.25, 11.25, 13.0
 açar sözdən əvvəl qalın blur halqa böyüyüb sönür, 0.4 s.
+
+### HUD annotasiyası
+Status: müşahidə · Mənbə: DLpV3HboBs_ 23.5-28.8
+obyektin üstündə nazik xətlər, xaç işarələri və bir qısa etiket; obyekt fırlansa da HUD ekranda sabit qalır.
+
+### Fırlanan durğu işarəsi hərf saçır
+Status: sınanıb · Mənbə: Dgeg4WKIAbH 0-3
+nöqtə + çubuq ("!") əvvəl gəlir, çubuq nöqtə ətrafında fırlanıb hərfləri orbitə atır, hərflər qövslə sözə yığılır, işarə sözün ilk hərfi ("I") olur.
+Resept: `scripts/recipes2.py` → `spin_spit()`.
+
+### Rəng inversiyası zərbədə
+Status: müşahidə · Mənbə: Dgeg4WKIAbH
+iki rəngli palitrada fon və forma hər 0.5-1 s yer dəyişir; hərəkət davam edir.
+
+### Partlayış → yığılma → partlayış loop-u
+Status: müşahidə · Mənbə: DZKm22XKRju
+İnqrediyent buludu mərkəzə yığılıb məhsula çevrilir, qapaq kadr kənarından gəlir, sonda yenidən dağılır; ilk və son kadr eynidir. 6-7 s.

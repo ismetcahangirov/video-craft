@@ -9,5 +9,8 @@ Rejim B-də əvvəl uyğun mövzunu oxu, sonra texnikaları [library](../referen
 | [xidmet-ozunutanitma](xidmet-ozunutanitma.md) | portfolio, frilans xidməti |
 | [proses-breakdown](proses-breakdown.md) | istehsal, açılış, "necə düzəltdim" |
 | [luks-emlak-dialoq](luks-emlak-dialoq.md) | əmlak, showroom, otel |
+| [mehsul-reklami](mehsul-reklami.md) | fiziki məhsul, AI video/3D |
+| [3d-kod-filmi](3d-kod-filmi.md) | alət/xidmət tanıtımı, kodla 3D |
+| [3d-ic-mekan](3d-ic-mekan.md) | ab-hava, POV, nostalgiya, horror |
 
 Yeni janr gələndə yeni fayl aç.

@@ -165,3 +165,36 @@ hərflər 3D-də dağınıq və fırlanmış gəlir, ~0.6 s-də sətrə oturur; 
 ### Kamera ilə birgə maşınka yazısı
 Status: müşahidə · Mənbə: Df4lMkoKEId 58.2–59.9
 italik mətn nəhəng başlayır, hərf-hərf yazılır və kamera geri çəkildikcə obyektin (puf) üstündə kiçilib "yapışır".
+
+### Söz = video pəncərəsi
+Status: müşahidə · Mənbə: Dfph8HIJt_d 1.1–19
+kadr mərkəzində nəhəng heavy sans söz; hərflərin içi bir klip, xarici başqa klip (və ya tərs rəng); hər nitq sözündə dəyişir.
+
+### Hərf uzadılması
+Status: müşahidə · Mənbə: Dfph8HIJt_d 3.9–7.6
+danışanın uzatdığı saitlər yazıda təkrarlanır ("REAAAAL").
+
+### Grotesk + script üst-üstə
+Status: müşahidə · Mənbə: Deb1itnJjwq, DhGEUAeNW1B
+qalın birinci sözün sağ-altına aksent rəngli əl yazısı ikinci söz minir.
+
+### Rəqəm obyektin arxasında (yubiley kartı)
+Status: müşahidə · Mənbə: Dg97qnetvMU 75–81
+nəhəng metal rəqəm heykəlin arxasında böyüyüb dayanır; rəqəmlər arasında obyekt; dövri işıq süpürməsi.
+
+### Sıx üst-üstə yığın (hərf-hərf blur giriş)
+Status: müşahidə · Mənbə: DehkOI3qX6d 0.5–1, 22–24
+qrotesk sətirlər interlinyaj <1; ağ/sarı növbə; hərflər soldan blur ilə; bitmiş yığın kiçilib yerini yeni cümləyə verir.
+
+### Sətir ucları serif + ağır caps
+Status: müşahidə · Mənbə: DehkOI3qX6d 11–13, 25–31
+köməkçi sözlər incə serif və sətrin iki kənarında, açar söz aralarında/altında ağır caps.
+
+### Qövs boyu mətn
+Status: sınanıb · Mənbə: Dehjq7QqHeo 4.5–6.5, 17.3–18.6
+mətn dairəvi obyektin kənarı boyu hərf-hərf yazılır, ağ glow.
+Resept: `scripts/recipes2.py` → `arc_text()`.
+
+### Ransom-note hərflər
+Status: müşahidə · Mənbə: Dehjq7QqHeo 1–1.5, 10.5–11.4
+hər hərf ayrı font/rəng/kağız parçası, 0.2 s-dən bir dəyişir.

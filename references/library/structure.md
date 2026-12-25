@@ -57,3 +57,59 @@ klişe açılış → ikinci personaj "heç kim belə danışmır" → "bəs nə
 ### Edit breakdown (öz işini izah)
 Status: müşahidə · Mənbə: Df4lMkoKEId
 hook montajı → nəticə rəqəmi → mərhələlər (3D "stage N" başlığı) → proqram ekranı → çətinlik → yayımlanmış post mock-u. Split/stack ilə danışan və sübut eyni anda görünür.
+
+### Proses göstər, sonra nəticə (AI reklam)
+Status: müşahidə · Mənbə: DfPT4l0TNx-
+prompt kartı → storyboard → ikinci prompt → boş çərçivə → tam ekran nəticə.
+
+### UI səhnə, miniatür qəhrəman
+Status: müşahidə · Mənbə: DhDyk-pSGFK
+tətbiq ekran görüntüsü fon; qəhrəman UI elementləri ilə fiziki davranır, dəyişikliklər yığılır.
+
+### Saat damğalı gün
+Status: müşahidə · Mənbə: DhKUf0wxFwI
+hər səhnədə eyni yerdə "saat | ad emoji"; səhnə 0.8–1.5 s; sonda "Good Night" kartı.
+
+### Geniş plan sonda
+Status: müşahidə · Mənbə: DguouotSCAM
+yaxın planlarla başla, məkanı yalnız finalda göstər.
+
+### Nostalji əşya → sehr → qayıdış (loop)
+Status: müşahidə · Mənbə: DhQgSx4ogUN, DhS8suJI_FK
+POV real otaq → uşaq əli toxunur → əşya canlanır/böyüyür → real otağa dönüş, ilk kadrla birləşir.
+
+### Yubiley / kimlik filmi
+Status: müşahidə · Mənbə: Dg97qnetvMU
+simvol-hook → keçmiş (arxiv, portret) → torpaq → sınaq → bərpa → müasir nailiyyətlər → mozaika → rəqəm kartı.
+
+### Nömrəli yol xəritəsi ekranı
+Status: müşahidə · Mənbə: Dehjq7QqHeo
+"3 yol var" → 1·2·3 düymələri; hər hissədən əvvəl eyni ekran, ox növbəti nömrəyə keçir.
+
+### Sözü deyilən anda UI yazılır
+Status: müşahidə · Mənbə: Dehjq7QqHeo 24–44
+ekran demosu böyüdülmüş kadrlarla, prompt typewriter-i nitqlə sinxron, altda tək söz.
+
+### Kadr / boş kart növbəsi
+Status: müşahidə · Mənbə: DLpV3HboBs_ 4.75, 9.75-12.7, 29-30.5
+güclü cümlələr görüntüsüz dənəli tünd kartda deyilir, sonra yenidən parlaq kadr.
+
+### Eyni ssenari, başqa dünya
+Status: müşahidə · Mənbə: Dg-igmdo63p + DhGPrqzhTHN
+Bir skript (söz-söz cümlə → alətləri inkar → üç hiss → COMMENT) iki fərqli 3D dünyada: biri kosmos, biri səma + neon yol. "Hər video fərqli olsun" qaydasının praktiki yolu.
+
+### Gərginlik nərdivanı (horror)
+Status: müşahidə · Mənbə: DUYrflZiFKx
+Sakit detal turu → işığın dəyişməsi → uzaqda hərəkətsiz fiqur → əşya özü yıxılır → 2 s sakitlik → üzə sıçrayış → qara ekran.
+
+### Müəllif hook-u: "mən X-əm, 2 ayda bunu yaratdım"
+Status: müşahidə · Mənbə: DUYrflZiFKx 0 s
+İlk 1.75 s mərkəzdə 3 sətirlik sticker mətn, altda ayrıca yer/il kartı (serif, solğun sarı) dünyanı qurur.
+
+### Maşın hekayəsi: inqrediyent → mexanizm → məhsul
+Status: müşahidə · Mənbə: DaiP0pNzS9y
+Uydurma cihaz tərkibi qatlarla göstərir, sıxır, damcı ilə qabı doldurur; bitiş hero still. Mətnsiz işləyir.
+
+### Rəng kartı → məhsul otaqda (kataloq ritmi)
+Status: müşahidə · Mənbə: DezEVZ6iAmM
+Yarıya bölünmüş iki tekstura kartı (rəng adları) 0.9 s, sonra eyni palitrada otaq + məhsul 1 s; 5 təkrar. Nömrə + artikul + qiymət yuxarıda.

@@ -12,3 +12,7 @@ zərbə sözü ultra-condensed (Anton/Druk tipli), emosional söz italic serif v
 ### Ə hərfi olan əvəzlər
 Status: yoxlanıb (font cmap) · Mənbə: De9F95tu1vT
 Outfit-də ə yoxdur. League Spartan, Lexend, Plus Jakarta Sans: ə ğ ı İ var.
+
+### Mərkəzdə tək kiçik serif sətir
+Status: müşahidə · Mənbə: DLpV3HboBs_
+2-4 söz, kadrın mərkəzində, kiçik ölçü, açar söz qırmızı və ya başqa kəsim (italik/piksel); animasiyasız sərt dəyişmə.

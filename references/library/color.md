@@ -27,3 +27,7 @@ saf ağ əvəzinə krem, incə scanline, grain, yüngül RGB ofset; bütün fər
 ### İsti fon / soyuq paltar studiyası
 Status: müşahidə · Mənbə: Df4lMkoKEId (danışan plan)
 arxada narıncı-qırmızı praktik lampalar, ön planda teal-boz geyim, aşağı hissə qaraya gradient (altyazı yeri).
+
+### Tekstura ilə rəng adı (məxmər + ştukatur)
+Status: müşahidə · Mənbə: DezEVZ6iAmM 0 s
+Düz rəng yerinə material: yuxarı yarı parça qırışı, aşağı yarı suvaq; geniş aralıqlı caps ad. Cütlük sonrakı kadrda eynən görünür.

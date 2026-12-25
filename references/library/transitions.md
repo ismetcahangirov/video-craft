@@ -99,3 +99,56 @@ bir az əyik ağ düzbucaqlı 2–3 kadrda keçir.
 ### Göz qapağı keçidi
 Status: sınanıb (scripts/recipes.py `eyelid`, 2026-12-25) · Mənbə: Df4lMkoKEId 14.0–14.6
 gözlərini yuman adamdan sonra yuxarı-aşağı yumşaq qara qövslər bağlanır, qaranlıqdan növbəti (xatirə) kadrı açılır.
+
+### İşıq konusu maskası
+Status: müşahidə · Mənbə: Deb1itnJjwq 1.0–6.6
+kamera/proyektor ikonundan çıxan ağ üçbucaq dönür; səhnə yalnız konusun içində görünür, növbəti səhnə konus qaranlıqdan keçəndə dəyişir.
+
+### Şaquli whip-blur
+Status: müşahidə · Mənbə: DgXdkm9TpKX 3.7, 5.4, 8.1, 9.6
+çıxan plan 2–3 kadrda güclü bir istiqamətli blur-a gedir, gələn plan eyni istiqamətdən netləşir (~0.35 s). PIL: istiqamətli box blur + translate.
+
+### Boş → dolu / dolu → boş
+Status: müşahidə · Mənbə: DhKUf0wxFwI 9.5–10, 12–12.6
+eyni kompozisiyanın iki halı arasında sərt kəsim zaman keçməsini göstərir.
+
+### Zolaq yığılması
+Status: müşahidə · Mənbə: DhKUf0wxFwI 2.3, 12.7
+üfüqi video zolaqları kadr xaricindən bir-bir sürüşüb ekranı doldurur.
+
+### Elementin davamlılığı
+Status: müşahidə · Mənbə: DeF8z3XoLdh
+eyni dairə hərf → fon → disk → kürə → nöqtə olur; hər fəsil keçidi ondan doğur.
+
+### İşıq açarı ilə dünya dəyişmə
+Status: müşahidə · Mənbə: DhS8suJI_FK 9.1, 19.1
+kamera yerində qalır, işıq bir kadrda sönür/yanır və səhnə başqa dünya olur.
+
+### Forma zənciri
+Status: müşahidə · Mənbə: Dg97qnetvMU 11–21
+hər kadrın əsas forması (dairə, nöqtələr, xətlər) növbətinin formasına çevrilir: günəş → zəncirotu → quşlar → orkestr sırası.
+
+### Gözdən gözə
+Status: müşahidə · Mənbə: Dg97qnetvMU 33
+iki yaxın plan gözləri eyni koordinata gətirilir, 0.25 s dissolve (kodla: affine uyğunlaşdırma).
+
+### Açılışdan giriş
+Status: müşahidə · Mənbə: Dg97qnetvMU 28, 56
+linzadakı əks və ya alət ağzı növbəti kadrın pəncərəsi olur, zoom ilə doldurur.
+
+### Divar yığımı → tək obyekt
+Status: müşahidə · Mənbə: Dg97qnetvMU 71–74
+keçmiş kadrlar plitə divarında görünür, divar dairəvi maskaya sıxılıb final obyektinin detalına çevrilir.
+
+### Light-leak flaş
+Status: müşahidə · Mənbə: DehkOI3qX6d (2.1, 10, 13.4, 16.75, 37.25)
+narıncı-sarı film yanığı 0.15–0.25 s, hər blok arasında eyni keçid.
+
+### Forma morph (düzbucaqlı → linza)
+Status: sınanıb · Mənbə: Dehjq7QqHeo 16.75–17.5
+kadrın küncləri dairəyə qədər yuvarlanır və fisheye gücü eyni anda artır.
+Resept: `scripts/recipes2.py` → `fisheye()`.
+
+### Qabarıq qövslü pərdə
+Status: müşahidə · Mənbə: Dgeg4WKIAbH 4.75-5
+yeni rəng aşağıdan əyri kənarla qalxıb kadrı silir.

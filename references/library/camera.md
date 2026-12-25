@@ -19,3 +19,19 @@ kamera ekranı ikonları (P, AF-S, expozisiya) + mərkəz fokus kvadratı + shut
 ### Plan ölçüsü ritmi (tək otaq)
 Status: müşahidə · Mənbə: Dbvg-nZT6XL
 geniş → punch-in → yuxarıdan → top-down masa → insert kartlar → geniş; hər cümlədə dəyişir.
+
+### 90° çevrilmiş kompozisiya
+Status: müşahidə · Mənbə: DgXdkm9TpKX
+üfüqi səhnə 9:16 kadrda yana yerləşdirilir; üz/obyekt yaxın planda bütün hündürlüyü tutur.
+
+### Ön plandakı obyektin arxasından
+Status: müşahidə · Mənbə: DguouotSCAM 9.4, 14, 17.5
+külqabı, qol, pul dəstəsi kadrın alt 1/3-ni tutur; üz onun arxasından görünür və ya yavaş-yavaş açılır.
+
+### Müşahidəçi turu: tək plan, whip ilə "montaj"
+Status: müşahidə · Mənbə: DUYrflZiFKx
+Geniş linza, yuxarı rakurs; otaqda yavaş pan, hadisə dəyişəndə güclü motion blur-lu whip. Kəsim demək olar yoxdur.
+
+### Şaquli eniş: obyekt boyu tək plan
+Status: müşahidə · Mənbə: DaiP0pNzS9y 2 s
+Hündür obyekt 9:16-da yuxarıdan aşağı hissə-hissə açılır, hər hissədə bir hadisə; sonda push-in.
