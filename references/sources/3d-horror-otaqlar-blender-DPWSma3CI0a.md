@@ -15,4 +15,4 @@ Blender (mətndə deyilir). Ölçü: 30 fps · -15 LUFS · 92.3 BPM · kəsim 17
 | 18-18.4 | qapıdan dördayaqlı məxluq üzə hücum edir | - |
 | 18.4-19 | qara | sərt kəsim |
 
-Hook: "Я 3D-художник / Зацени что я создал / в Blender за 7 дней", ağ sans, [DUYrflZiFKx](2026-12-25-DUYrflZiFKx.md) ilə eyni şablon.
+Hook: "Я 3D-художник / Зацени что я создал / в Blender за 7 дней", ağ sans, [3d-horror-usaq-otagi-DUYrflZiFKx](3d-horror-usaq-otagi-DUYrflZiFKx.md) ilə eyni şablon.

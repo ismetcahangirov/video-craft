@@ -1,5 +1,5 @@
 # sam.john.creates: sitat üzərində tipoqrafik film montajı (~25 s, 16:9)
-Mənbə: https://www.instagram.com/reel/Dfph8HIJt_d/ · analiz: 2026-12-25 · eyni müəllif: [Df4lMkoKEId](2026-12-25-Df4lMkoKEId.md)
+Mənbə: https://www.instagram.com/reel/Dfph8HIJt_d/ · analiz: 2026-12-25 · eyni müəllif: [proses-edit-breakdown-azadliq-Df4lMkoKEId](proses-edit-breakdown-azadliq-Df4lMkoKEId.md)
 
 | vaxt | nə | texnika |
 |---|---|---|

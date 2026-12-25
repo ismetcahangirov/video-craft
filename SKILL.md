@@ -18,7 +18,7 @@ description: Use when the user sends a video, link or other source to learn vide
    `dissect.py frame <video> <t> <out.png> --crop X Y W H --zoom 4` (koordinatlar mənbə pikselində).
 5. **[references/analysis-checklist.md](references/analysis-checklist.md) üzrə keç.** Hər bənd ya doldurulur, ya "yoxdur" yazılır. Boş buraxılmır.
 6. **Yaz:**
-   - `references/sources/<YYYY-MM-DD>-<slug>.md`: səhnə-səhnə cədvəl (checklist-dəki şablon);
+   - `references/sources/<mövzu>-<nə-öyrədir>-<ID>.md`: səhnə-səhnə cədvəl (checklist-dəki şablon). Ad latın hərfləri ilə, mövzu əvvəldə, mənbə ID-si sonda; tarix faylın içində;
    - yeni texnikaları `references/library/*.md` fayllarına əlavə et; mövcud olanı təkrarlama, mənbəni və variantı ona qoş;
    - `references/index.md`-yə bir sətir.
 7. **Təkrar et (mənimsəmə).** Ən azı 1–2 yeni və ya çətin texnikanı kodla 2–4 s-lik sınaq klipi kimi yenidən qur, orijinalla yan-yana kadrları tutuşdur. Alınan resepti kitabxanaya yaz və statusu `sınanıb` et. Sınanmayan `müşahidə` qalır. İstifadəçi "yalnız analiz" desə, buraxılır.

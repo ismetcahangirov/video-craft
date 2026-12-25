@@ -1,6 +1,6 @@
 # Denis Holc: "This whole film is code" 2-ci variant (retro TV, 9:16, 12.74 s)
 Mənbə: https://www.instagram.com/reel/Dg-igmdo63p/ · analiz: 2026-12-25
-Caption: "GPT 6.3 Astra is good" (model adı müəllifin sözüdür, yoxlanmayıb). [DhGPrqzhTHN](2026-12-25-DhGPrqzhTHN.md) ilə eyni ssenari, tam başqa dünya.
+Caption: "GPT 6.3 Astra is good" (model adı müəllifin sözüdür, yoxlanmayıb). [3d-kod-filmi-kosmik-robot-DhGPrqzhTHN](3d-kod-filmi-kosmik-robot-DhGPrqzhTHN.md) ilə eyni ssenari, tam başqa dünya.
 
 Ölçü: 30 fps · -14.1 LUFS · 99.4 BPM · kəsim 2.57 / 7.37 / 8.4 / 8.73 / 9.33 · nitq ingiliscə.
 

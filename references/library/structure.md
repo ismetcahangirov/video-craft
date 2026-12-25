@@ -1,7 +1,7 @@
 # Quruluş və hook
 
 ### BEFORE/AFTER portfolio qabı
-Status: müşahidə · Mənbə: sources/2026-12-25-Dft-V_lqhDR
+Status: müşahidə · Mənbə: sources/portfolio-before-after-Dft-V_lqhDR
 Görünüş: açıq fonda kiçik sönük "BEFORE" (xam), böyük parlaq "AFTER" (montaj), eyni vaxtda sinxron oynayır.
 Ölçülər: AFTER 50%W×50%H, radius 5%W, iri yumşaq kölgə; BEFORE ~28%W, desaturasiya. Başlıqlarda hərəkətli işıq zolağı.
 Nə vaxt: öz montaj xidmətini satmaq (No Limits Creative).

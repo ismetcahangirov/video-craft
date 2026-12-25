@@ -37,7 +37,7 @@ LUFS, true peak; BPM; kəsimlərin zərbəyə düşmə %-i; SFX anları (onset +
 canlı çəkiliş / 3D / AI video / 2D motion / screen capture; AI izləri; ehtimal olunan alətlər; bizim stack-də necə edilər; nə edilə bilmir.
 
 ---
-## Mənbə faylının şablonu (`sources/<tarix>-<slug>.md`)
+## Mənbə faylının şablonu (`sources/<mövzu>-<nə-öyrədir>-<ID>.md`)
 ```markdown
 # <ad>
 Mənbə: <url/fayl> · <w>×<h>, <fps> fps, <s> s · analiz: <tarix>

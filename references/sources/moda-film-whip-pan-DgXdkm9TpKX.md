@@ -20,4 +20,4 @@ Mənbə: https://www.instagram.com/reel/DgXdkm9TpKX/ · 9:16 · analiz: 2026-12-
 ## İstehsal üsulu
 Canlı çəkiliş (ehtimal; qurğular və dəri fakturası). Whip-pan montajda blur ilə gücləndirilib.
 
-Sondakı loqo Arabco Media (AML): [DguouotSCAM](2026-12-25-DguouotSCAM.md) ilə eyni studiya.
+Sondakı loqo Arabco Media (AML): [film-retro-cinayet-sehnesi-DguouotSCAM](film-retro-cinayet-sehnesi-DguouotSCAM.md) ilə eyni studiya.

@@ -2,7 +2,7 @@
 Mənbə: https://www.instagram.com/reel/DcI2sUKxktO/ · analiz: 2026-12-25
 Ölçü: 1080x1920, 30 fps · -14.2 LUFS · 123 BPM · 12 sərt kəsim. Park, yeriyən və oturan aparıcı.
 
-[DYwset0R5kP](2026-12-25-DYwset0R5kP.md) ilə eyni sistem (nazik ağ sans + qalın rəngli vurğu, sözə bağlı obyektlər). Yeniliklər:
+[emlak-rubluk-yekun-DYwset0R5kP](emlak-rubluk-yekun-DYwset0R5kP.md) ilə eyni sistem (nazik ağ sans + qalın rəngli vurğu, sözə bağlı obyektlər). Yeniliklər:
 | s | element |
 |---|---|
 | 0-2.6 | punch-in/out ilə başlanğıc; "It's no" nazik iri + "secret," qalın teksturalı; CLIENTS bənövşəyi başın arxasında |

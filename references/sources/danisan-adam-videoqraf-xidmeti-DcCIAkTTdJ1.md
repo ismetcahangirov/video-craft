@@ -1,5 +1,5 @@
 # Barsol Media: "We are not just videographers" (danışan adam, ~40.8 s)
-Mənbə: https://www.instagram.com/reel/DcCIAkTTdJ1/ · dikey · analiz: 2026-12-25 · ev stili [Dbvg-nZT6XL](2026-12-25-Dbvg-nZT6XL.md) ilə eynidir
+Mənbə: https://www.instagram.com/reel/DcCIAkTTdJ1/ · dikey · analiz: 2026-12-25 · ev stili [danisan-adam-3d-muhit-tipoqrafiyasi-Dbvg-nZT6XL](danisan-adam-3d-muhit-tipoqrafiyasi-Dbvg-nZT6XL.md) ilə eynidir
 
 | vaxt | mətn | texnika |
 |---|---|---|

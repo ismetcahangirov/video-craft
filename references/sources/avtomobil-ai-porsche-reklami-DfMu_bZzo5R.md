@@ -1,5 +1,5 @@
 # abceditz: Porsche AI reklamı, eyni boru xətti (~18 s)
-Mənbə: https://www.instagram.com/reel/DfMu_bZzo5R/ · 9:16 · analiz: 2026-12-25 · eyni struktur: [DfPT4l0TNx-](2026-12-25-DfPT4l0TNx-.md)
+Mənbə: https://www.instagram.com/reel/DfMu_bZzo5R/ · 9:16 · analiz: 2026-12-25 · eyni struktur: [avtomobil-ai-unboxing-storyboard-DfPT4l0TNx-](avtomobil-ai-unboxing-storyboard-DfPT4l0TNx-.md)
 
 | vaxt | nə |
 |---|---|
