@@ -1,0 +1,101 @@
+# Keçidlər
+
+### Rəngli light-leak keçidi
+Status: müşahidə · Mənbə: Dft-V_lqhDR 8.1, 13.2 (qırmızı), 18.6 s (yaşıl)
+3–5 kadr: kadr mövzu rəngində işıqla dolur (screen), əyri parlaq zolaq keçir, altında səhnə dəyişir. Rəng növbəti səhnənin mənasına uyğundur.
+
+### Sinus-dalğa wipe
+Status: müşahidə · Mənbə: DgNFIuNMby1 4.0 və 6.0 s
+iki rəngli ekran sərhədi dalğa şəklindədir (A·cos), yuxarı hərəkət edib yeni rəngə tam keçir.
+
+### Glitch blok invert
+Status: müşahidə · Mənbə: DhGEUAeNW1B 5.0–5.4 s
+2–3 kadr: təsadüfi düzbucaqlılarda invert + rəng swap; mətndə sarı blok.
+
+### Flash-bloom mətn keçidi
+Status: müşahidə · Mənbə: DhGEUAeNW1B 3.0, 4.25 s
+mətn 4–6 kadr ağ bloom (threshold glow ↑, scale 1.05), altında yeni mətn/pozisiya.
+
+### Radial halqa wipe (klikdən)
+Status: müşahidə · Mənbə: DgOxp-mMZRJ 3.75–4.2; 1.25–1.6
+klik nöqtəsindən qalın brend rəngli halqa böyüyür, daxilində yeni səhnə (12 kadr, ease-out).
+
+### Motion-blur swipe
+Status: müşahidə · Mənbə: DgVaAgkMQIT 2.4–2.6 s
+bütün səhnə yuxarı güclü şaquli blur ilə uçur, yenisi ağ fonda.
+
+### Halftone radial distortion
+Status: müşahidə · Mənbə: DgiIKLBKxeh 6.0–6.2 s
+kənardan halftone nöqtələr + lens-bulge, 4–6 kadr, sonra təmiz səhnə.
+
+### Whip-blur zolaq açılışı
+Status: müşahidə · Mənbə: DgKO5tSuAXh 0–1.25 s
+kadr 4 üfüqi zolağa bölünür, hər biri güclü hərəkət blur-u ilə sırayla (~0.25 s) açılır.
+
+### Cırılmış kağız açılışı
+Status: müşahidə · Mənbə: DgKO5tSuAXh 18.4–19.1
+ağ lifli kənarlı 2 zolaq ortadan ayrılır, altda halftone B&W səhnə. Resept: noise-jitter poliline kənar + ağ stroke 20–40px.
+
+### Pixel-stretch və spray wipe
+Status: müşahidə · Mənbə: DgKO5tSuAXh 13.75, 14.6
+şaquli sütun uzatma (row smear) 3–4 kadr; ağ sprey boya hissəcikləri kadrı örtür.
+
+### Yanmış kənar / duotone-invert flash
+Status: müşahidə · Mənbə: DgKO5tSuAXh 11.75, 12.5, 13.0, 15.5
+1–3 kadrlıq duotone, invert, kvadrat glitch blok; narıncı yanıq xətti.
+
+### Forma match zənciri
+Status: müşahidə · Mənbə: DfXekYuJMFd
+bir səhnənin dairəsi növbəti səhnənin fərqli mənalı dairəsidir (yol nişanı → AirTag → linza → halqa → shutter). Planlama: əvvəl forma siyahısı, sonra səhnələr.
+
+### RGB-glitch söndürmə
+Status: müşahidə · Mənbə: DfXekYuJMFd 16.0 s
+2–3 kadr RGB ayrılması + üfüqi zolaq yerdəyişməsi → qara.
+
+### Obyekt wipe (nişangah, duman, halqa)
+Status: müşahidə · Mənbə: DI1XhkFSfs9 2.25, 4.25
+səhnədəki qrafik element kadrı tam örtənə qədər böyüyür.
+
+### VHS tracking pozulması
+Status: müşahidə · Mənbə: DTnpxJEif1a 5.0
+2–3 kadr üfüqi sürüşmə, qara zolaq, xromatik.
+
+### "Editor viewport" göstərmək
+Status: müşahidə · Mənbə: DTnpxJEif1a 4.0, DfXekYuJMFd 9 s
+0.3–1 s gizmo oxları/bounding box/proqram pəncərəsi görünür, sonra təmiz kadr: "pərdə arxası" effekti.
+
+### Rəngli flash/invert
+Status: müşahidə · Mənbə: Dbvg-nZT6XL 1.5, 2.5
+1–3 kadr aksent rəngdə invert və ya monoxrom.
+
+### Fonun cırılıb video açması
+Status: müşahidə · Mənbə: Dbvg-nZT6XL 9.0
+insanın arxasında neon kənarlı əyri yarıq açılır, içində b-roll (maska: insan ön qatda).
+
+### İşıq nöqtəsindən loqoya
+Status: müşahidə · Mənbə: Dbvg-nZT6XL 23.4–26
+səhnə qaralır, praktik lampa qalır, nöqtə uçub loqonu "yandırır".
+
+### Axtarış-kadr seriyası (tək söz)
+Status: müşahidə · Mənbə: DEmxB0fyP1q 13.75–14.9
+eyni söz fərqli sayt/poster kadrlarında mərkəzdə, kadr başına ~0.2 s.
+
+### Liquify ilə peyda olma
+Status: müşahidə · Mənbə: DfaHdixTWUY 0.5–0.9
+boş plana insan dalğa distorsiyası ilə gəlir (eyni ştativ, iki take + displacement map).
+
+### Gecə → gündüz eyni rakurs
+Status: müşahidə · Mənbə: DfaHdixTWUY 26.6–27.5
+dron iki vaxtda eyni trayektoriya və ya relight; 1 s dissolve.
+
+### Kadr → kart → UI dünyası
+Status: müşahidə · Mənbə: DhDd8zXzsQ0 4.75
+bütün kadr rounded karta kiçilir, Y oxunda çevrilir, arxa üzdə pəncərə kollajı.
+
+### Əyik ağ panel wipe
+Status: müşahidə · Mənbə: DhDd8zXzsQ0 25.5, DeZ4uvdTtn3 17.9
+bir az əyik ağ düzbucaqlı 2–3 kadrda keçir.
+
+### Göz qapağı keçidi
+Status: sınanıb (scripts/recipes.py `eyelid`, 2026-12-25) · Mənbə: Df4lMkoKEId 14.0–14.6
+gözlərini yuman adamdan sonra yuxarı-aşağı yumşaq qara qövslər bağlanır, qaranlıqdan növbəti (xatirə) kadrı açılır.
