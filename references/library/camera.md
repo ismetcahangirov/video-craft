@@ -35,3 +35,11 @@ Geniş linza, yuxarı rakurs; otaqda yavaş pan, hadisə dəyişəndə güclü m
 ### Şaquli eniş: obyekt boyu tək plan
 Status: müşahidə · Mənbə: DaiP0pNzS9y 2 s
 Hündür obyekt 9:16-da yuxarıdan aşağı hissə-hissə açılır, hər hissədə bir hadisə; sonda push-in.
+
+### Hərəkətdə kəsim (ev turu)
+Status: müşahidə · Mənbə: DbLDJGzRNLv 9-18, 34-53
+Hər kadr irəli/yan uçuşla başlayır və bitir; son və ilk 2-3 kadr güclü istiqamətli bulanıqlıqdır, kəsim görünmür.
+
+### Barrel roll ilə açılış və loop
+Status: müşahidə · Mənbə: DajE4xOtKbw 0-1.3, 8.1-9.2
+Yuxarıdan kadr tam dövrə vurur, sona yaxın təkrarlanıb başlanğıca bağlanır. Kodla: geniş kadr + rotate + radial blur.

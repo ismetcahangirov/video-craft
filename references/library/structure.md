@@ -113,3 +113,22 @@ Uydurma cihaz tərkibi qatlarla göstərir, sıxır, damcı ilə qabı doldurur;
 ### Rəng kartı → məhsul otaqda (kataloq ritmi)
 Status: müşahidə · Mənbə: DezEVZ6iAmM
 Yarıya bölünmüş iki tekstura kartı (rəng adları) 0.9 s, sonra eyni palitrada otaq + məhsul 1 s; 5 təkrar. Nömrə + artikul + qiymət yuxarıda.
+
+### Sadalama oyunu və pozulan sonluq
+Status: müşahidə · Mənbə: DeweBP0iMRz
+Rəng dövrü gözlənti yaradır, sonra eyni rəng təkrarlanır, final "Red-ish." Nömrəli 17 məhsul 19 s-ə sığır (0.85 s/kadr).
+
+### Qiymət birkası metaforası ("ideyaların qiyməti")
+Status: müşahidə · Mənbə: DgivLJRMhw5
+Ağrı rəqəmlə göstərilir (sayğac, birkalar), ideyalar otaqda canlanır, birkalar qoparılır, sonda CTA "comment X". Hər vəd kadrda dərhal sübut olunur.
+
+### Yazılan şərh sahəsi ilə CTA
+Status: müşahidə · Mənbə: DhA2f0Ehgth 28-30
+"Comment" + "Add a comment..." sahəsinə açar söz yazılır, göndər düyməsinə klik halqası, altında "and I'll send you ...".
+
+### AFTER / BEFORE / PROMPT iş prosesi layout-u
+Status: müşahidə · Mənbə: DRUBy0ijMjX
+Nəticə solda, start-end kadrlar sağda, altda taymlayn və prompt mətni; "necə etdim" kontenti. AI studiya (No Limits tipli) üçün uyğun format.
+
+### Loop: son keçid ilk kadra qaytarır
+Status: müşahidə · Mənbə: DByvbyKNRW6, DRUBy0ijMjX, DgroJ0dMmy2

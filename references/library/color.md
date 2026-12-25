@@ -31,3 +31,7 @@ arxada narıncı-qırmızı praktik lampalar, ön planda teal-boz geyim, aşağ�
 ### Tekstura ilə rəng adı (məxmər + ştukatur)
 Status: müşahidə · Mənbə: DezEVZ6iAmM 0 s
 Düz rəng yerinə material: yuxarı yarı parça qırışı, aşağı yarı suvaq; geniş aralıqlı caps ad. Cütlük sonrakı kadrda eynən görünür.
+
+### Pəncərə kölgəsi still-i canlandırır
+Status: müşahidə · Mənbə: DeweBP0iMRz, DezEVZ6iAmM
+İnteryer foto/mockup-a diaqonal çərçivə kölgəsi (günəş zolaqları). Yavaş zoom ilə birlikdə.

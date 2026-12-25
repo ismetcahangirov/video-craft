@@ -198,3 +198,31 @@ Resept: `scripts/recipes2.py` → `arc_text()`.
 ### Ransom-note hərflər
 Status: müşahidə · Mənbə: Dehjq7QqHeo 1–1.5, 10.5–11.4
 hər hərf ayrı font/rəng/kağız parçası, 0.2 s-dən bir dəyişir.
+
+### Səhnə səthinə yazı (döşəmə, masa üzü, su)
+Status: müşahidə · Mənbə: DgivLJRMhw5 7.6, 5.0, 27.6
+Söz homografiya ilə səthə yatırılır, əksi/dalğası qalır, kamera ilə birlikdə hərəkət edir.
+
+### Səpələnmiş cümlə
+Status: müşahidə · Mənbə: DgivLJRMhw5 2.3-4.6
+Cümlənin hər sözü danışıqla ayrı yerdə çıxır və qalır; göz kadrı gəzir. Sonda nəhəng açar söz.
+
+### Sözün mənasını geyinən vurğu
+Status: müşahidə · Mənbə: DhA2f0Ehgth
+GOLD qızıl gradient, SUNSET isti glow, CITY LIGHTS bənövşəyi + kontur, SHADOW əks tekstura. Qalan mətn neytral ağ qalır, ona görə hər biri hadisə olur.
+
+### Seçim tutacaqlı mətn (selection handles)
+Status: müşahidə · Mənbə: DhA2f0Ehgth 12.6-14, 25-27
+Cümlə yazılır, kənarlarında telefon mətn-seçmə tutacaqları, mis rəng.
+
+### 3 səviyyəli üst-üstə söz (kiçik sans + nəhəng sans + rəngli italic serif)
+Status: müşahidə · Mənbə: DhNlAX-xp0h, Dg5E4GxRsCW
+Serif yalnız emosional sözdə; rəng mövsümə görə (tünd yaşıl; yeni ildə krem). Giriş-çıxış istiqamətli smear ilə.
+
+### Qalıcı CTA başlığı
+Status: müşahidə · Mənbə: DhNlAX-xp0h 26.7+, Dg5E4GxRsCW 11.7+
+"comment \"söz\"" yuxarıda qalır, altında addımlar dəyişir.
+
+### Seçim çərçivəli vurğu sözü
+Status: müşahidə · Mənbə: DhSvo_ZxDs_ 17.8-19
+İri söz qırmızı punktir çərçivə + 4 künc kvadratı içində; hərflər qarışıq sıra ilə açılır.

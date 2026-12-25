@@ -12,5 +12,6 @@ Rejim B-də əvvəl uyğun mövzunu oxu, sonra texnikaları [library](../referen
 | [mehsul-reklami](mehsul-reklami.md) | fiziki məhsul, AI video/3D |
 | [3d-kod-filmi](3d-kod-filmi.md) | alət/xidmət tanıtımı, kodla 3D |
 | [3d-ic-mekan](3d-ic-mekan.md) | ab-hava, POV, nostalgiya, horror |
+| [avtomobil-neqliyyat](avtomobil-neqliyyat.md) | maşın, təyyarə, texnika |
 
 Yeni janr gələndə yeni fayl aç.

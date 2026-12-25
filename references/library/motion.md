@@ -81,3 +81,70 @@ iki rəngli palitrada fon və forma hər 0.5-1 s yer dəyişir; hərəkət davam
 ### Partlayış → yığılma → partlayış loop-u
 Status: müşahidə · Mənbə: DZKm22XKRju
 İnqrediyent buludu mərkəzə yığılıb məhsula çevrilir, qapaq kadr kənarından gəlir, sonda yenidən dağılır; ilk və son kadr eynidir. 6-7 s.
+
+### Obyekt annotasiyası + cəmlənən qiymət sayğacı
+Status: müşahidə · Mənbə: DgivLJRMhw5 4.8-7.4
+Əşyaların ətrafında künc çərçivəsi və etiket bir-bir çıxır, yuxarıda cəm artır, sonda əl ilə cızılmış işarələr. SFX: Countdown/Count-up.
+
+### Adamın ətrafında fırlanan foto silindri
+Status: müşahidə · Mənbə: DYwset0R5kP 6.5-9.9
+Kartlar sinə hündürlüyündə dairə üzrə fırlanır, arxadakılar adamın maskasının arxasından keçir; girişdə uzaqdan böyüyür, çıxışda kiçilib yox olur.
+
+### İsim deyiləndə əşya görünür
+Status: müşahidə · Mənbə: DYwset0R5kP
+Hər konkret isim (açar, xəritə, pul, foto) deyildiyi anda 1-2 s obyekt olur. Subtitr neytral qalır.
+
+### Dairədən açılan həb etiketi (dot → pill)
+Status: müşahidə · Mənbə: DcI2sUKxktO 12.1-13.6
+Neon konturlu nöqtə yerinə uçur, eninə açılıb içində mətn yazılır. İki maddə adamın iki yanında.
+
+### Rəqəmlə birlikdə artan foto halqası
+Status: müşahidə · Mənbə: DcI2sUKxktO 4-5.6
+Sayğac 0→N gedərkən ətrafda hər mərhələdə yeni foto; hədəfdə rəqəm rəng dəyişir (yaşıl).
+
+### Gələn zəng banneri / artım xətti
+Status: müşahidə · Mənbə: DcI2sUKxktO 21, 23.6
+"clients reach out" → telefon bildirişi; "results" → arxa planda parlayan qrafik xətti.
+
+### Dama oturdulmuş məkan adı
+Status: müşahidə · Mənbə: DbLDJGzRNLv 4.9-6.1
+Dron kadrında şəhər adı obyektin müstəvisinə perspektivlə yapışdırılıb track olunur.
+
+### Adı çəkilən otaqların miniatürləri
+Status: müşahidə · Mənbə: DbLDJGzRNLv 30.4-34
+Sadalama zamanı yuvarlaq künclü kvadratlar başın solunda, üstündə, sağında bir-bir çıxır.
+
+### Əlaqə həbi
+Status: müşahidə · Mənbə: DbLDJGzRNLv 71
+Tündşəffaf həb: avatar + ad + nömrə, soldan açılır; "zəng edin" sözü ilə eyni anda.
+
+### Aparıcı nöqtə (one dot drives everything)
+Status: müşahidə · Mənbə: DgroJ0dMmy2 (bütün video)
+Tək vurğu rəngli nöqtə: i nöqtəsi, cümlə nöqtəsi, kursor, keçid maskası. Enəndə əzilir (squash), uçanda uzanır; hər enişi zərbəyə. Enişi elementi işə salır (mətn açılır, düymə dolur).
+
+### İkiqat artan plitələr
+Status: müşahidə · Mənbə: DgroJ0dMmy2 19.8-22.2
+2→4→8→...→200+ loqo plitəsi, hər zərbədə şəbəkə sıxlaşır, mərkəzdə sayğac.
+
+### Başlanğıca qayıdan loop
+Status: müşahidə · Mənbə: DgroJ0dMmy2 30.3-31.2
+Son kadr ilk kadrla eynidir; maye dalğası keçidi örtür.
+
+### Böyüdülmüş cihaz UI-si
+Status: müşahidə · Mənbə: DhSvo_ZxDs_ 36-41
+Telefondakı düymə sırası kadrda böyük şüşə panel kimi təkrarlanır; basılan düymə dairə ilə yanır, altında rəngli status sətri. Tutorialda oxunaqlılıq verir.
+
+### Obyektə yapışan nişan halqası
+Status: müşahidə · Mənbə: DhSvo_ZxDs_ 0-6, 11.6, 31
+İncə ağ halqa + sarı üfüq xətti + dərəcə rəqəmi; obyektlə birlikdə hərəkət edir.
+
+### Kart karuseli (video 1/2/3)
+Status: müşahidə · Mənbə: DhSvo_ZxDs_ 27-30
+
+### AR məhsul seçim menyusu
+Status: müşahidə · Mənbə: DhDXujtRz1a 0-2.3
+Sürüşdürmə ilə məhsul dəyişir; hər birinin vurğu rəngi, yer halqası, iri ad və spesifikasiya kartı (NN/03). Mebel, avtomobil, mənzil üçün uyğun.
+
+### Sabit obyekt, dəyişən xəritə (waypoint turu)
+Status: müşahidə · Mənbə: DhDXujtRz1a 9.8-11
+Obyekt kadrın mərkəzində qalır, fon zərbə ilə dəyişir; yer adı + koordinat + künc mötərizələri.

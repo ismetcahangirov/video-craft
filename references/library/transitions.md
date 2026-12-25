@@ -152,3 +152,27 @@ Resept: `scripts/recipes2.py` → `fisheye()`.
 ### Qabarıq qövslü pərdə
 Status: müşahidə · Mənbə: Dgeg4WKIAbH 4.75-5
 yeni rəng aşağıdan əyri kənarla qalxıb kadrı silir.
+
+### Divar kənarı wipe (wall wipe)
+Status: müşahidə · Mənbə: DgivLJRMhw5 33.4-34.3
+Qaranlıq divar/qapı kənarı kadrı yandan keçir, arxasında yeni otaq; köhnə mətn divarla çıxır, yenisi gəlir.
+
+### Qısa blur keçidi (yeriyən aparıcı)
+Status: müşahidə · Mənbə: DYwset0R5kP 6.2, 16.75, 21.5, 26.4
+3-4 kadr istiqamətli blur, yeni məkanda eyni mövqe; nitq kəsilmir.
+
+### Defocus keçidi
+Status: müşahidə · Mənbə: DcI2sUKxktO 23.0, 25.3
+2-4 kadr güclü bulanıqlıq, arxasında eyni adam başqa planda.
+
+### Forma portalı (dairə / nişan içinə uçuş)
+Status: müşahidə · Mənbə: DDPpSRRN8am 2.3, 4.4, 13.2; DByvbyKNRW6 4.9, 13.7, 16.1
+Növbəti səhnədəki dairəvi obyekt (təkər, fara, emblem) pəncərə kimi: içində əvvəlki kadr, kamera yaxınlaşıb keçir. Maska + scale ilə kodla təkrar olunur.
+
+### Ön plan maneəsi ilə keçid
+Status: müşahidə · Mənbə: DByvbyKNRW6 6.3, 7.5
+Güzgü/sütun kadrın qarşısından keçir, arxasında səhnə dəyişir.
+
+### Uçan kəsilmiş nüsxə
+Status: müşahidə · Mənbə: DajE4xOtKbw 4.1-4.5, DhSvo_ZxDs_ 5.6
+Əsas obyektin cutout-u böyüyüb/uçub ekranı keçir, arxasında plan dəyişir. Maska + scale + motion blur.

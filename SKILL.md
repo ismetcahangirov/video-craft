@@ -26,7 +26,7 @@ description: Use when the user sends a video, link or other source to learn vide
 
 ## Rejim B: video hazırla
 1. `references/index.md` oxu, mövzuya uyğun texnikaları `library/`-dən götür. İstifadəçi mənbə adı deyibsə, onun `sources/` faylı əsasdır.
-2. Səhnə cədvəli qur (vaxt, kadr, mətn, texnika, keçid, səs). Uzun render-dən əvvəl 5–6 sınaq kadrı/still göstər.
+2. Səhnə cədvəli qur (vaxt, hiss, kadr, mətn, texnika, keçid, səs). Kadr/işıq/hərəkət [references/guides/zache-shot-guide.md](references/guides/zache-shot-guide.md) üzrə hissdən çıxır; SFX [references/sfx.md](references/sfx.md)-dən seçilir (əvvəl Rensei dəsti). Uzun render-dən əvvəl 5–6 sınaq kadrı/still göstər.
 3. Render yolunu səhnəyə görə seç (bir videoda qarışa bilər):
    - Python/PIL/numpy kompozitor (nümunə engine: ayrıca talking-head engine; hazır funksiyalar: `scripts/recipes.py`);
    - 3D: Blender, three.js və ya CSS 3D (HTML + Playwright);
